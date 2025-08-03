@@ -1,0 +1,27 @@
+﻿@page
+@model IndexModel
+
+<h2> Water Drinking Logger</h2>
+
+<table class="table">
+
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Glasses Drank</th>
+        </tr>
+    </thead>
+    <tbody
+
+    @foreach (var log in Model.Logs)
+    {
+        
+        <tr>
+            <td>@log.date.ToShortTimeString()</td>
+            <td>@log.GlassDrank</td>
+        </tr>    
+    }
+    </tbody>
+</table>
+
+<a class="btn btn-primary" href="/Add">Add Entry</a>

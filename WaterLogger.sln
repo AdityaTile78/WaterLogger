@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WaterLogger", "WaterLogger\WaterLogger.csproj", "{59808DFB-11EC-4092-B35B-0396BF6987B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59808DFB-11EC-4092-B35B-0396BF6987B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59808DFB-11EC-4092-B35B-0396BF6987B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59808DFB-11EC-4092-B35B-0396BF6987B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59808DFB-11EC-4092-B35B-0396BF6987B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7BD83A61-4210-4FA1-881A-BD95C68D9772}
+	EndGlobalSection
+EndGlobal
